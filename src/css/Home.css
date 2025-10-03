@@ -1,0 +1,92 @@
+.product-grid {
+    display: flex;
+    flex-wrap: nowrap; /* Prevents items from moving to the next line */
+    gap: 1.5rem;
+    padding: 1rem;
+    width: 99%;
+    margin: 0 auto;
+    background-color: #fafafa;
+    overflow-x: auto; /* Enables horizontal scroll */
+    overflow-y: hidden; /* Hides vertical scroll */
+    margin-bottom: 10px;
+}
+
+.product-grid > * {
+    flex: 0 0 auto; /* Ensures each item keeps its width */
+    min-width: 230px; /* Item minimum width */
+}
+
+/* Scrollbar style */
+.product-grid::-webkit-scrollbar {
+    width: 18px;
+}
+.heading{
+    background: linear-gradient(to right, #94004f, #d81b60); /* Gradient background */
+    color: white;
+    padding: 20px 20px;
+    text-align: center;
+    margin-top: 130px;
+    font-size: 1.5rem;
+}
+
+.header-title{
+    color: black;
+    margin-top: 15px;
+    object-fit: cover;
+    background-color: #94004f;
+    width: 99%;
+    margin-left: .5%;
+    text-align: center;
+    padding: 15px;
+    color: white;
+    font-weight: bold;
+    font-size: 1.3rem;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+.header-title2{
+    color: black;
+    margin-top: 20px;
+    object-fit: cover;
+    background-color: #94004f;
+    width: 99%;
+    margin-left: .5%;
+    text-align: center;
+    padding: 15px;
+    color: white;
+    font-weight: bold;
+    font-size: 1.3rem;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+.loading-msg,
+.error-msg{
+  text-align: center;
+  color: #06080bcf;
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-top: 55px;
+  margin-bottom: 50px;
+}
+
+@media (min-width:481px) and ( max-width: 720px) {
+    .heading{
+        margin-top: 110px;
+    }
+    .product-grid::-webkit-scrollbar {
+        width: 18px !important;
+    }
+    
+}
+
+@media (max-width: 480px) {
+    .heading{
+        margin-top: 109px;
+    }
+}
+
+@media (max-width: 400px) {
+    .heading{
+        margin-top: 115px;
+    }
+}

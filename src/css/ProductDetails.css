@@ -1,0 +1,164 @@
+.details-page{
+    width: 100%;
+    margin: 125px auto;
+    background-color: #f5f5f5;
+         
+}
+.details-back-btn{
+    background-color: white;
+    border: 1.5px solid  #ed017f;
+    padding: 8px 13px;
+    border-radius: 5px;
+    width: 10%;
+    font-weight: bold;
+    margin-left: 45%;
+    margin-top: 5px;
+    margin-bottom: 6px;
+}
+.details-back-btn:hover{
+    cursor: pointer;
+    background-color: #ed017f;
+    color: white;
+    transition: 0.2s ease;
+}
+.product-details-heading{
+    width: 96%;
+    display: flex;
+    box-shadow: 20px 10px 10px rgba(0, 0, 0, 0.06);
+
+    gap: 10%;
+    margin: 0 auto;
+    background-color: white;
+}
+
+.product-details-image{
+    width: 30%;
+    align-items: center;
+    margin-left: 15%;
+}
+
+.product-info{
+    color: #000000;   
+}
+.product-details-title{
+    font-size: 2.5rem;
+    margin-top: 20%;
+    margin-bottom: 8%;
+    font-weight: lighter;
+}
+.price-details{
+    font-size: 2rem;
+    color: #e63946;
+    font-weight: bold;
+}
+.rating-details{
+    margin-top: 10px;
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+}
+
+.add-to-cart-btn{
+    display: block;
+    margin-top: 5px;
+    padding: 8px 19px;
+    border: 1.5px solid  #ed017f;
+    border-radius: 5px;
+    font-weight: bold;
+    background-color: white;
+    margin-bottom: 30px;
+}
+.add-to-cart-btn:hover{
+    cursor: pointer;
+    background-color: #ed017f;
+    color: white;
+    transition: 0.2s ease;
+}
+
+.other-info{
+    width: 96%;
+    background-color: white;
+    margin: 2% auto;
+}
+.details{
+    margin-left: 10px;
+    margin-top: 10px;
+    font-weight: 500;
+    font-size: 1.3rem;
+}
+.review-container{
+    margin-left: 10px;
+    margin-top: 10px;
+
+}
+.reviews-heading{
+    margin-bottom: 10px;
+    text-decoration: underline;
+}
+.review{
+    box-shadow: 0px 8px 8px rgba(0, 0, 0, 0.06);
+    margin-bottom: 8px;
+
+}
+.review-content{
+    margin-bottom: 2px;
+    margin-left: 10px;
+    font-size: 1.2rem;
+}
+.err-results-msg{
+    margin-top: 160px;
+    text-align: center;
+  color: #06080bcf;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+
+@media (max-width: 480px) {
+    .details-back-btn{
+        width: 80px;
+    }
+    .product-details-heading{
+        display: grid;
+        width: 80;
+        gap: 0;
+
+    }
+    .product-details-image{
+        width: 70%;
+        align-items: center;
+        margin-left: 15%;
+        margin-bottom: 0;
+    }
+
+    .product-info{
+        width: 95%;
+        margin: 0 auto;
+    }
+    .product-details-title{
+        font-size: 2rem;
+        margin-bottom: 10px;
+    }
+    .rating-details{
+        font-size: 1.2rem;
+    }
+    .details{
+        font-size: 1.1rem;
+    }
+    .other-info{
+        font-size: 1rem;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+

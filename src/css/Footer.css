@@ -1,0 +1,48 @@
+.footer{
+    margin-top:30px auto;
+    background-color: #2e2e2e;
+    color: rgb(216, 214, 214);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 70px;
+}
+.contact{
+    margin: 15px 0;
+    display: flex;
+    font-weight: bold;
+}
+.contact-form{
+    margin-left: 20px;
+}
+.contact-form p{
+    margin-bottom: 6px;
+}
+.contact-form a{
+    text-decoration: none;
+    color: rgb(216, 214, 214);
+}
+.contact-form a:hover{
+    color: white;
+}
+
+/* ---------------- Responsive ---------------- */
+
+@media (max-width:480px) {
+  .footer{
+    gap: 30px;
+  }
+  .contact{
+    width: 98%;
+    font-size: 0.6rem;
+  }
+}
+@media (max-width:480px) {
+  .footer{
+    gap: 25px;
+  }
+  .contact{
+    width: 98%;
+    font-size: 0.6rem;
+  }
+}

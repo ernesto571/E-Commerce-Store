@@ -1,0 +1,106 @@
+.item-container {
+    position: inherit;
+    overflow: hidden;
+    background-color:rgb(251, 251, 251);
+    transition: all 0.2s ease;
+    max-width: 100%;
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+    height: 100%;
+    border: 1px solid rgb(220, 213, 213);
+}
+.item-container:hover{
+    transform: translateY(-3px);
+    transition: 0.2s ease;
+    border: 1px solid grey;
+    position: relative;
+    overflow: hidden;
+}
+.item-image{
+    width: 80%;
+    margin: 5px auto;
+    background-color: rgb(251, 251, 251);
+}
+.item-image:hover{
+    cursor: pointer;
+}
+.item-info{
+    margin-top: 5px;
+    width: 100%;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    white-space: nowrap;
+    color: #1c1d1f;
+    margin-left: 4%;
+    letter-spacing: 0.5px;
+}
+.item-name{
+    font-size: 1.2rem;
+}
+.item-name, .item-price, .item-rating{
+    padding-top: 4px;
+    margin-bottom: 4px;
+}
+.add-cart{
+    padding: 10px 0;
+    margin: 17px auto;
+    font-weight: bold;
+    border: none;
+    background-color: rgb(251, 251, 251);
+    width: 90%;
+    border: 1.5px solid  #ed017f;
+    color: #ed017f;
+    border-radius: 4px;
+}
+.add-cart:hover{
+    cursor: pointer;
+    background-color: #ed017f;
+    color: white;
+    transition: 0.2s ease;
+}
+.price-section {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+.item-price {
+    color: #e63946;
+    font-weight: bold;
+}
+.original-price {
+    text-decoration: line-through;
+    color: #888;
+    font-size: 0.9rem;
+}
+
+/* ---------------- Responsive ---------------- */
+@media (min-width:481px) and ( max-width: 720px) {
+    
+    .item-image{
+        width: 60%;
+    }
+    .item-container{
+        margin-bottom: 5px;
+    }
+}
+
+@media (max-width: 480px) {
+    .item-image{
+        width: 60%;
+    }
+    .item-container{
+        margin-bottom: 5px;
+    }
+}
+
+@media (max-width: 400px) {
+    .item-image{
+        width: 60%;
+    }
+    .item-container{
+        margin-bottom: 5px;
+    }
+}
+

@@ -1,0 +1,241 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto',sans-serif;
+}
+nav {
+    position: fixed;
+    width: 100%;
+    top: 0;
+}
+.search-form{
+    display: flex;
+    background-color: #ed017f;
+    padding: 10px;
+}
+.store-name{
+    color: white;
+    font-size: 2rem;
+    font-weight: bold;
+    align-items: center;
+}
+.store-name:hover{
+    cursor: pointer;
+    transform: scale(0.95);
+}
+.search{
+    max-width: 100%;
+    margin: 0 auto;
+}
+.search input{
+    padding-top: 10px ;
+    padding-bottom: 10px;
+    padding-right: 120px;
+    padding-left: 15px;
+    border-radius: 5px;
+    font-weight: bold;
+    border: none;
+    text-align: left;
+    color: #939393; 
+}
+.search input::placeholder{
+    width: 100%;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden;
+}
+.search input:focus{
+    border: 1px solid #ed017f;
+    outline: none;
+}    
+.search-btn{
+    background-color: #fba100;
+    border: none;
+    padding: 10px 30px;
+    font-weight: bold;
+    border-radius: 5px;
+    margin-left: 5px;
+    color: #ffffff; 
+}
+.search-btn:hover{
+    background-color: #fb9f00f8;
+    cursor: pointer;
+    transform: scale(0.95);
+    transition: 0.2s ease;
+}
+.cart-btn{
+    background-color: #33b27b;
+    border: none;
+    padding: 10px 30px;
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 0.9rem;
+    border-radius: 8px;
+}
+.cart-btn:hover{
+    transition: 0.3s ease;
+    transform: scale(0.95);
+    cursor: pointer;
+}
+.cart-btn {
+    position: relative;
+}
+.cart-badge {
+    position: absolute;
+    top: -6px;
+    right: -8px;
+    background-color: #94004f;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 2px 6px;
+    border-radius: 50%;
+}
+.profile-btn{
+    margin-left: 10px;
+    font-weight: bold;
+    color: white;
+    background-color: #fba100;
+    border: none;
+    padding: 0 10px;
+    border-radius: 8px;
+    cursor: pointer;
+} 
+.profile-btn:hover{
+    transition: 0.2s ease;
+    transform: scale(0.97);
+    cursor: pointer;
+} 
+.category-card{
+    display: flex;
+    background-color: #94004f;
+    overflow-x: auto;
+    white-space: nowrap;
+    gap: 10px;
+}
+.category-card::-webkit-scrollbar{
+    height: 6px;
+}
+.card-btn{
+    display: flex;
+    padding: 15px 30px; 
+    background-color: #94004f;
+    border: none;
+    font-weight: bold;
+    font-size: 1rem;
+    color: white;
+    text-align: center;
+    line-height: normal;
+    align-items: center;
+    justify-content: center;
+    min-width: max-content;
+}
+.card-btn:hover{
+    background-color: white;
+    color: black;
+    transform: 0.3s ease;
+    cursor: pointer;
+}
+
+
+
+/* ---------------- Responsive ---------------- */
+@media (min-width:481px) and ( max-width: 720px) {
+    .store-name{
+        font-size: 1.5rem;
+        display: flex;
+    }
+    .search{
+        width: 50%;
+        display: flex;
+        margin-left: 10%;
+    }
+    .search input{
+        padding:2px 3px;
+        width: 500px;
+        height: 40px;
+    }
+    .search-btn{
+        padding: 7px 10px;
+        display: flex;
+        align-items: center;
+        margin-left: 3px;
+        width: 80px;
+        height: 40px;
+    }
+    .cart-btn{
+        padding: 3px 5px;
+        font-size: 0.9rem;
+    }
+    .profile-btn{
+        padding: 3px 3px;
+    }
+    
+}
+
+@media (max-width: 480px) {
+    
+    .store-name{
+        font-size: 1.4rem;
+        display: flex;
+    }
+    .search{
+        width: 30%;
+        display: flex;
+        margin-left:4%;
+    }
+    .search input{
+        padding:2px 3px;
+        width: 150px;
+        height: 40px;
+    }
+    .search-btn{
+        padding: 2px 3px;
+        margin-left: 3px;
+        width: 50px;
+        height: 40px;
+    }
+    .cart-btn{
+        padding: 3px 5px;
+        font-size: 0.9rem;
+    }
+    .profile-btn{
+        padding: 3px 5px;
+    }
+}
+
+@media (max-width: 400px) {
+    
+    .store-name{
+        font-size: 1.3rem;
+        display: flex;
+    }
+    .search{
+        width: 30%;
+        display: flex;
+        margin-left:5%;
+    }
+    .search input{
+        padding:2px 3px;
+        width: 100px;
+        height: 40px;
+    }
+    .search-btn{
+        padding: 2px 3px;
+        margin-left: 3px;
+        width: 50px;
+        height: 40px;
+    }
+    .cart-btn{
+        padding: 3px 5px;
+        font-size: 0.8rem;
+        width: 60px;
+    }
+    .profile-btn{
+        padding: 3px 5px;
+        width: 50px;
+
+    }
+}
+
